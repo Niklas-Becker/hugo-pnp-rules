@@ -20,3 +20,8 @@ Extreme Toad kann gerade noch sehen, wie Violent Olm den Berater Sakatama hinric
 Das Duell zwischen Extreme Toad und Violent Olm ist so schnell vorbei, wie es brutal ist. Der unehrenhafte Violent Olm fällt als erster. Extreme Toad hat ihn diagonal geteilt. Jedoch wird auch er schwer verwundet und steckt sein Katana in den Boden.
 
 Extreme Toad versieht seine Klinge mit dem Namen **OLM-SPALTER** und hängt seinen Hut auf das Heft des Schwertes. Die mächtige Waffe färbt sich mit dem Gemisch aus dem Blut der beiden Krieger in ein dunkles Violett, als Extreme Toad seine letzten Atemzüge von sich gibt.
+
+{{< cards >}}
+  {{< card title="Prinzessin Kappasuke" image="/images/kappasuke.png" method="Resize" options="400x400" >}}
+  {{< card title="Violent Olm" image="/images/violent_olm.png" method="Resize" options="400x400" >}}
+{{< /cards >}}
