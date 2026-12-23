@@ -1,6 +1,5 @@
 ---
 session-date: 2026-04-11
-weight: 10
 ---
 
 Test Bitch
