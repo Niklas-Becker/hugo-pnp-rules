@@ -12,7 +12,7 @@ Die Abenteuer von HELLiOS One, Tuma'nogra, Gimli Hendrix und Tuff Wellwalk.
 {{< cards >}}
   {{< card title="HELLiOS One" image="/images/Hellios.webp" subtitle="Warforged Artificer"  method="Resize" options="400x400" >}}
   {{< card title="Tuma'nogra" image="/images/tuma.webp" subtitle="Half-Orc Wizard"  method="Resize" options="400x400" >}}
-  {{< card title="Tuff Wellwalk" image="images/barry.webp" subtitle="Half-Elf Sorcerer/Cleric"  method="Resize" options="400x400" >}}
+  {{< card title="Tuff Wellwalk" image="images/tuff.jpg" subtitle="Half-Elf Sorcerer/Cleric"  method="Resize" options="400x400" >}}
   {{< card title="Gimli Hendrix" image="/images/Gimli-Hendrix.webp" subtitle="Human Fighter/Ranger"  method="Resize" options="400x400" >}}
 {{< /cards >}}
 

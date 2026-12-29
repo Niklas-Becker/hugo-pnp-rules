@@ -2,12 +2,14 @@
 title: Eberron Saga
 ---
 
-Die Abenteuer von HELLiOS One, Tuma'nogra, Gimli Hendrix und Tuff Wellwalk.
+Die Abenteuer von HELLiOS One, Tuma'nogra, Oswald Osbournius und Narnesh.
 
 **Frühere Begleiter**:
 - Finbar Stoirm aka Barry McCockiner
 - Jin Infel
 - Holden McGroin
+- Tuff Wellwalk
+- Gimli Hendrix
 
 ### Teile der Kampagne
 Die Kampagne besteht derzeit aus 4 Teilen. Die Sessions der ersten drei Arcs sind in kurze Teile zusammengefasst. Ab dem 4. Teil werden die direkten Zusammenfassungen der einzelnen Sessions hochgeladen.
